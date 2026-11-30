@@ -93,5 +93,9 @@ plt.show()
 ```
 
 ### Output:
+<img width="958" height="502" alt="image" src="https://github.com/user-attachments/assets/53ef2dc3-f44e-4d7f-8a0e-1dc6730c235f" />
+
+<img width="712" height="496" alt="image" src="https://github.com/user-attachments/assets/2e76fe0b-2bc8-42c6-ba44-bc123d3ae761" />
 
 ### Result:
+The HITS algorithm was successfully implemented in Python. Authority and Hub scores for each node were calculated and visualized using a bar chart.
