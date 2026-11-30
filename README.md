@@ -1,5 +1,6 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
-### DATE: 
+### REG NO: 212225230241
+### DATE: 30/11/2026
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
